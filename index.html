@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#ecf9f4"/>
+<meta name="description" content="Сөйле, балапан! — сөйлеуді қолдауға арналған қазақша интерактивті саяхат. Үш әлем, мейірімді кейіпкерлер және асықтырмайтын тапсырмалар."/>
+<title>Сөйле, балапан! — Сиқырлы саяхат</title>
+<link rel="icon" href="assets/mascot_simple.webp" type="image/webp"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="sky-decoration sky-decoration-one" aria-hidden="true"></div>
+<div class="sky-decoration sky-decoration-two" aria-hidden="true"></div>
+<div class="app-shell">
+  <header class="site-header">
+    <button class="brand" data-action="home" aria-label="Басты бетке өту">
+      <span class="brand-mark"><img src="assets/mascot_simple.webp" alt=""/></span>
+      <span class="brand-copy"><strong>Сөйле, балапан!</strong><small>Сиқырлы саяхат</small></span>
+    </button>
+    <nav class="main-nav" aria-label="Ойын навигациясы">
+      <button data-action="home" class="nav-link" id="nav-home">⌂ <span>Басты бет</span></button>
+      <button data-action="map" class="nav-link" id="nav-map">◈ <span>Әлем картасы</span></button>
+    </nav>
+    <div class="top-actions">
+      <div class="star-counter" id="global-counter" aria-live="polite"><span>⭐</span><strong>0/3</strong></div>
+      <button class="icon-button" data-action="settings" aria-label="Ойын параметрлері" title="Параметрлер">⚙</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <footer class="footer"><span>🌼 Әр баланың өз ырғағы бар.</span><span>Жаттығуларды ересек адаммен немесе логопедпен бірге орындауға болады.</span></footer>
+</div>
+<noscript>Ойынды бастау үшін браузерде JavaScript қосыңыз.</noscript>
+<script src="game.js"></script>
+</body>
+</html>
